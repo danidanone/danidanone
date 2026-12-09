@@ -51,16 +51,3 @@ Me dedico a convertir datos en información que ayude a decidir. Trabajo en **Bu
 ---
 
 <!-- Cuando tengas un proyecto de Power BI, Tableau o Machine Learning, añade aquí una sección "Proyectos destacados" con una frase y el enlace al repositorio. -->
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=danidanone&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danidanone&layout=compact&theme=tokyonight&langs_count=6" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0f2a4a&height=90&section=footer" />
-</p>
